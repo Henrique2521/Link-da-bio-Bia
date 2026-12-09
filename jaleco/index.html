@@ -42,6 +42,25 @@ details[open] .plus{transform:rotate(45deg)}
 details{border-radius:18px;background:#1E1F13;border:1px solid rgba(229,226,185,.1);padding:0 24px}
 details p{margin:0 0 22px}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2209013690494227');
+fbq('track', 'PageView');
+document.addEventListener('click', function(ev){
+  var a = ev.target.closest && ev.target.closest('a[href*="kiwify.com.br"]');
+  if (a && window.fbq) { fbq('track', 'InitiateCheckout'); }
+}, true);
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2209013690494227&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 
